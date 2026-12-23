@@ -20,10 +20,6 @@
         <li>😄 Pronouns: He/Him</li>
         <li>⚡ Fun fact: I 💖 to code 24x7.</li>
       </ul>
-      <p>
-        🎢 <b>Profile Visitors Count:</b>
-        <img src="https://visitor-badge.glitch.me/badge?page_id=TU_USUARIO.TU_USUARIO" alt="Visitors" align="absmiddle" />
-      </p>
     </td>
     <td width="42%" align="center" valign="middle">
       <img alt="Coding" src="https://repository-images.githubusercontent.com/588181932/e36ec678-7984-4cdd-8e4c-a3932772ff8e" />
