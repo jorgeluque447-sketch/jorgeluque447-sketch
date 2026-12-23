@@ -1,6 +1,6 @@
 <h1 align="center"><b>Hi , I'm Jorge Luque </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
-### About me🧑:
+ About me🧑:
 
 <img align="right" alt="Schleidens" width="340" src="https://cdn.dribbble.com/users/1059583/screenshots/4171367/coding-freak.gif" />
 
@@ -16,9 +16,7 @@ I am interested in learning DS,ML,AI and would 💖 to grow my knowledge in thes
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: I 💖 to code 24x7.
 - 🎢 Profile Visitors Count:
-
 ![](https://visitor-badge.glitch.me/badge?page_id=Davekibh.Davekibh)
-
 <br clear="right"/>
 
 <h3 align="left">Languages and Tools:</h3>
