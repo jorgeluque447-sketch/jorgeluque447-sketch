@@ -16,7 +16,9 @@ I am interested in learning DS,ML,AI and would 💖 to grow my knowledge in thes
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: I 💖 to code 24x7.
 - 🎢 Profile Visitors Count:
+ <img src="https://media.giphy.com/media/M4NykXxUE0HAcK7UJ6/giphy.gif" width="50px" height="50px"></img> Languages and Tools
 ![](https://visitor-badge.glitch.me/badge?page_id=Davekibh.Davekibh)
+
 <br clear="right"/>
 
 <h3 align="left">Languages and Tools:</h3>
