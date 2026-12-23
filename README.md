@@ -15,8 +15,7 @@ I am interested in learning DS,ML,AI and would 💖 to grow my knowledge in thes
 - ⚡ Fun fact: I 💖 to code 24x7.
 - 🎢 Profile Visitors Count:
 
-<img src="https://img.shields.io/badge/nuxt.js-00C58E?style=for-the-badge&logo=nuxt.js&logoColor=white"/>
-    <img align="center" alt="Schleidens" src="https://cdn.dribbble.com/users/1059583/screenshots/4171367/coding-freak.gif" />
+
     
 ![](https://visitor-badge.glitch.me/badge?page_id=Davekibh.Davekibh)
 
